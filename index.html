@@ -45,6 +45,7 @@ section{padding:clamp(3.6rem,8vw,7.5rem) 0;position:relative;scroll-margin-top:7
 .nav .links{margin-left:auto;display:flex;gap:1.35rem;font-size:.82rem;letter-spacing:.04em}
 .nav .links a{border:0;color:inherit;opacity:.82}
 .nav .links a:hover{opacity:1}
+.lbl-short{display:none}
 .nav .btn{border:1px solid currentColor;border-radius:100px;padding:.45rem .95rem;font-size:.78rem;letter-spacing:.06em;opacity:.9;cursor:pointer;background:transparent;color:inherit;font-family:var(--sans)}
 @media(max-width:840px){.nav .links{display:none}}
 
@@ -200,6 +201,16 @@ dialog.lb img{max-height:86vh;width:auto;margin:auto}
   .stops time{font-size:.76rem}
   .day{grid-template-columns:52px 1fr;gap:1rem}
   .day .d{font-size:1.9rem}
+  .nav{gap:.5rem;padding:.65rem 1rem}
+  .nav .mark{font-size:.92rem;max-width:52%}
+  .nav .btn{padding:.36rem .7rem;font-size:.7rem;letter-spacing:.03em;margin-left:auto}
+  .nav .btn-print{display:none}
+  .lbl-long{display:none}
+  .lbl-short{display:inline}
+  .stats div{padding:1.1rem .9rem}
+  .stats .l{font-size:.64rem;letter-spacing:.1em}
+  .hero .inner{padding-top:7.6rem}
+  .hero .kicker{font-size:.64rem;letter-spacing:.14em;border-radius:14px}
 }
 
 /* ---------- print ---------- */
@@ -255,8 +266,8 @@ dialog.lb img{max-height:86vh;width:auto;margin:auto}
     <a href="#memorable">Make it stick</a>
     <a href="#verify">Fact-check</a>
   </div>
-  <a class="btn no-print" href="kerala-plan.pdf" download style="border-bottom:0">Download PDF</a>
-  <button class="btn no-print" onclick="window.print()" style="margin-left:.5rem">Print</button>
+  <a class="btn no-print" href="kerala-plan.pdf" download style="border-bottom:0"><span class="lbl-long">Download PDF</span><span class="lbl-short">PDF</span></a>
+  <button class="btn no-print btn-print" onclick="window.print()" style="margin-left:.5rem">Print</button>
 </nav>
 
 <header class="hero" id="top">
