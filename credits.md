@@ -19,5 +19,7 @@ Source pages are on commons.wikimedia.org unless noted.
 | assets/houseboat.jpg | Houseboat in the Kerala backwaters | CC0 | Commons |
 | assets/varkala.jpg | Varkala beach | CC BY-SA | en.wikipedia.org/wiki/Varkala |
 | assets/kathakali.jpg | Kathakali performance | CC0 | Commons |
+| assets/azhimala.jpg | Gangadhareshwara sculpture, Azhimala Shiva Temple | CC0 | Commons (File:Shiva Statue at Aazhimala Shiva Temple.jpg) |
+| assets/jatayu.jpg | Jatayu sculpture, Chadayamangalam | CC0 | Commons (File:Jatayu sculpture.jpg) |
 
 If you reuse this page, keep the attribution block in the footer.
