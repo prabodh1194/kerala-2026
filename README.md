@@ -2,7 +2,7 @@
 
 Compact phone reference for three nights in Kovalam, 13–16 December 2026 — flights, The Leela, day-by-day plan, pure-veg food, cab numbers, bookings, packing.
 
-- `index.html` — the whole site (single file, no build step). Retro-poster design: full-bleed square slabs, one flat colour per section (paper, Darlington, Keppel, Beeswax, Sand, Cafe Latte), Fraunces section headings, Anton hero, Kovalam hero photo plus photo cells inside the bands (temple in Day 2, sadya in Food, sunset in Extras). Colours blended from the beach palette pins and the Retro Poster × Energy Rings gist.
+- `index.html` — the whole site (single file, no build step). Photo-chapter design: sticky full-viewport beach photos with floating frosted-glass palette cards (Palm Green, Ocean Breeze, Sunset Coral, Sand, Cafe Latte, Keppel, Darlington), Fraunces/Plus Jakarta/JetBrains Mono type, fixed frosted nav. Day colours retained inside the glass cards. Colours blended from the beach palette pins and the Retro Poster × Energy Rings gist.
 - `kerala-plan.pdf` — print version regenerated from the page (photos and landmarks/walks sections are screen-only in print).
 - `assets/` — Wikimedia Commons photographs; see `credits.md`.
 
