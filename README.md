@@ -10,4 +10,4 @@ Canonical home is moving to prabodhagarwal.com/trips/kerala-2026/ (source: `../m
 
 Structure: at-a-glance (flights/hotel/car warning) → Days 1–4 → Food → Cabs → Book/pack checklists (ticks save in the browser; the trip day highlights itself on 13–16 Dec) → beaches/extras and rechecks. Landmarks and guided walks are collapsed sections at the foot of the page.
 
-No prices on the page. Temple, Jatayu and Azhimala hours noted as "recheck" where sources conflict.
+No prices on the page. Temple and Azhimala hours noted as "recheck" where sources conflict.
